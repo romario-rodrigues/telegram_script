@@ -25,3 +25,7 @@ __pycache__/
 *.mkv
 *.temp
 Cursos_Telegram/
+
+# Credenciais e backups de sessão
+.env
+*.session.bak
